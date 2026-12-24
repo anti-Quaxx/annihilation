@@ -80,7 +80,71 @@
         }
         .team-footer {
             background:linear-gradient(to right, #060a30, #0d145e, #060a30);
+            color:white;
         }
+        .team-footer a {
+            color:white;
+            text-decoration:none;
+        }
+        .team-footer a:hover {
+            color:rgb(216, 216, 216);
+        }
+        .QLinks ul {
+            list-style:none;
+            padding:0px;
+        }
+        .QLinks {
+            margin-left:25px
+        }
+        .SocialDetails img {
+            width:35px;
+            height:35px;
+            object-fit:contain;
+            filter:invert(100%);
+            transition:0.2s;
+        }
+        .SocialDetails img:hover {
+            transform:scale(1.25);
+            filter:invert(100%);
+        }
+        .SocialDetails {
+            display:flex;
+            align-items:center;
+            gap:30px;
+            padding:0px;
+            margin:0px;
+            list-style:none;
+        }
+        .footerContent {
+            display: grid;
+            grid-template-columns:repeat(3, minmax(0, 1fr));
+            gap:20px;
+            align-items:start;
+        }
+        .quickLinks {
+            display:block;
+            margin-bottom:8px;
+        }
+        .quickLinks a:hover{
+            color:rgb(216, 216, 216);
+        }
+        .miniContacts h4 {
+            margin-bottom:10px;
+        }
+        .miniContacts p {
+            margin:0px;
+            line-height:1.5;
+        }
+        .footerBottom {
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            justify-content:center;
+            padding:5px 0px;
+            text-align:center;
+            border-top:rgb(216, 216, 216);
+        }
+
         @media (max-width: 1100px) {
             .nav {
                 flex-direction:column;
@@ -130,14 +194,11 @@
 
         <footer class="team-footer">
 
-            <div class="short-left">
-            <p> © 2026 Annihilation Racing. All rights reserved.</p>
-            <p>Created independantly by Annihilation Racing.</p>
-            </div>
+            <div class="footerContent">
 
             <div class="QLinks">
 
-            <h3>Links</h3>
+            <h3>Quick Links</h3>
 
             <ul class="quickLinks">
             <li><a href="index.html">Home</a></li>
@@ -147,6 +208,22 @@
             <li><a href="gallery.html">Gallery</a></li>
             <li><a href="contact.html">Contact Us</a></li> 
             </ul>
+
+            </div>
+
+            <div class="miniContacts">
+                <h3>Contact Us</h3>
+
+                <h4>Email</h4>
+                <a href="mailto:annihilation.racing@outlook.com">
+                    annihilation.racing@outlook.com</a>
+
+                <h4>Where We Are</h4>
+                <p>Leeds Mathematics School<br>
+                Leeds, West Yorkshire, UK</p>
+
+                <h4>Got any questions?</h4>
+                <h5><a href="contact.html">Get in Touch! -></a><h5>
 
             </div>
 
@@ -165,17 +242,45 @@
                         </a>
                     </li>
                     <li>
+                        <a href="https://www.tiktok.com/@annihilation.racing"
+                        target="_blank"
+                        rel="noopener noreferrer">
                         <img src="images/tiktok.svg" alt="TikTok">
+                        </a>
                     </li>
                     <li>
+                        <a href="https://www.instagram.com/annihilation.racing/"
+                        target="_blank"
+                        rel="noopener noreferrer">
                         <img src="images/instagram.svg" alt="Instagram">
+                        </a>
                     </li>
                     <li>
+                        <a href="https://x.com/annihilationRC"
+                        target="_blank"
+                        rel="noopener noreferrer">
                         <img src="images/x (1).svg" alt="X">
+                        </a>
                     </li>
                 </ul>
 
+                <h3>Interested in Supporting?</h3>
+                <h5>Help us push the limits of STEM Racing!</h5>
+                <h4><a href="contact.html">Become a Partner -></a></h4>
             </div>
+
+            </div>
+
+             <div class="footerBottom">
+
+            <h3>Thank you for supporting Annihilation! See you at Regionals!</h3>
+
+            <p> © 2026 Annihilation Racing. All rights reserved.</p>
+            <p>Created independantly by Annihilation Racing.</p>
+            <a href="#">Privacy Policy</a>
+            </div>
+
+
         </footer>
     </body>
 </html>

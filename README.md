@@ -20,3 +20,5 @@ Clicking on the social media icons in the footer allows you to be taken to the t
 I have used many classes as some specific areas required specific positioning to fix a readability issue or a positioning issue.
 
 I have hosted my website on github pages, and should work using the given link.
+
+The footer meets the header as of now, but will move when I add content to the main page.

@@ -7,6 +7,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap" rel="stylesheet">
 
+    <link
+  href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Racing+Sans+One&display=swap"
+  rel="stylesheet">
+
         <link rel="icon" type="image/png" href="images/Annihilation Favicon.png">
 
         <meta name="viewport" content="width=device-width", initial-scale="1.0">
@@ -81,6 +85,7 @@
         .team-footer {
             background:linear-gradient(to right, #060a30, #0d145e, #060a30);
             color:white;
+            border-top:3px solid #FCDE43;
         }
         .team-footer a {
             color:white;
@@ -89,9 +94,17 @@
         .team-footer a:hover {
             color:rgb(216, 216, 216);
         }
+        .normalText {
+            font-family:'Barlow', sans-serif;
+            font-weight:600;
+            font-style:italic;
+        }
         .QLinks ul {
             list-style:none;
             padding:0px;
+            font-family:'Barlow', sans-serif;
+            font-weight:600;
+            font-style:italic;
         }
         .QLinks {
             margin-left:25px
@@ -118,31 +131,78 @@
         .footerContent {
             display: grid;
             grid-template-columns:repeat(3, minmax(0, 1fr));
-            gap:20px;
+            gap:200px;
             align-items:start;
         }
         .quickLinks {
             display:block;
             margin-bottom:8px;
         }
+        .quickLinks a {
+            display:inline-block;
+            transition:0.13s ease-in-out;
+            transform-origin:left center;
+        }
+        ul.quickLinks {
+            gap:8px;
+            display:flex;
+            flex-direction:column;
+        }
         .quickLinks a:hover{
             color:rgb(216, 216, 216);
+            transform:scale(1.1);
         }
         .miniContacts h4 {
-            margin-bottom:10px;
+            margin-bottom:0px;
         }
         .miniContacts p {
             margin:0px;
-            line-height:1.5;
+            line-height:1;
+        }
+        .miniContacts a {
+            font-family:'Barlow', sans-serif;
+            font-weight:600;
+            font-style:italic;
+            display:inline-block;
+            transition:0.13s ease-in-out;
+            transform-origin:left center;
+        }
+        .miniContacts a:hover {
+            color:rgb(216, 216, 216);
+            transform:scale(1.1);
         }
         .footerBottom {
             display:flex;
             flex-direction:column;
             align-items:center;
             justify-content:center;
-            padding:5px 0px;
+            padding:2px 0px;
             text-align:center;
             border-top:rgb(216, 216, 216);
+        }
+        .smallsection {
+            position:relative;
+            bottom:25px;
+        }
+        .supporting a {
+            font-family:'Barlow', sans-serif;
+            font-weight:600;
+            font-style:italic;
+            display:inline-block;
+            transition:0.13s ease-in-out;
+            transform-origin:left center;
+        }
+        .supporting a:hover {
+            color:rgb(216, 216, 216);
+            transform:scale(1.1);
+        }
+
+        main {
+            color:white;
+        }
+        main img {
+            height:auto;
+            width:300px;
         }
 
         @media (max-width: 1100px) {
@@ -192,6 +252,9 @@
         
         </nav>
 
+        <main>
+            <img src="images/Racing Image .jpeg" id="RacingImage">
+        </main>
         <footer class="team-footer">
 
             <div class="footerContent">
@@ -214,13 +277,13 @@
             <div class="miniContacts">
                 <h3>Contact Us</h3>
 
-                <h4>Email</h4>
+                <h4 id="mail">Email</h4>
                 <a href="mailto:annihilation.racing@outlook.com">
                     annihilation.racing@outlook.com</a>
 
                 <h4>Where We Are</h4>
-                <p>Leeds Mathematics School<br>
-                Leeds, West Yorkshire, UK</p>
+                <div class="normalText"><p>Leeds Mathematics School<br>
+                Leeds, West Yorkshire, UK</p></div>
 
                 <h4>Got any questions?</h4>
                 <h5><a href="contact.html">Get in Touch! -></a><h5>
@@ -264,20 +327,26 @@
                     </li>
                 </ul>
 
+                <div class="supporting">
                 <h3>Interested in Supporting?</h3>
-                <h5>Help us push the limits of STEM Racing!</h5>
+                <div class="normalText"><h4>Help us push the limits of STEM Racing!</h4></div>
                 <h4><a href="contact.html">Become a Partner -></a></h4>
+                </div>
             </div>
 
             </div>
 
              <div class="footerBottom">
 
-            <h3>Thank you for supporting Annihilation! See you at Regionals!</h3>
+            <h3 id="thankYou">Thank you for supporting Annihilation! See you at Regionals!</h3>
 
-            <p> © 2026 Annihilation Racing. All rights reserved.</p>
-            <p>Created independantly by Annihilation Racing.</p>
+            <div class="normalText">
+                <div class="smallsection">
+            <p> © 2026 Annihilation Racing. All rights reserved. Created independantly by Annihilation Racing.</p>
             <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+
             </div>
 
 

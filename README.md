@@ -18,3 +18,5 @@ I wanted to have a smooth animation that enlarges links when hovered over. The p
 Clicking on the social media icons in the footer allows you to be taken to the team's social media accounts. I have used noopener and noreferrer to decrease the risk of malicious activity (such as anything intercepting the user when clicking on the links)
 
 I have used many classes as some specific areas required specific positioning to fix a readability issue or a positioning issue.
+
+I have hosted my website on github pages, and should work using the given link.
